@@ -1,0 +1,344 @@
+{
+    "users": [
+        {
+            "username": "samyukthaks",
+            "password": "1234"
+        },
+        {
+            "username": "insha ",
+            "password": "2025"
+        },
+        {
+            "username": "insha",
+            "password": "2025"
+        },
+        {
+            "username": "simiya",
+            "password": "224"
+        }
+    ],
+    "patients": [
+        {
+            "name": "samyuktha",
+            "age": "21",
+            "gender": "Female",
+            "symptoms": "fever",
+            "analysis": {
+                "differentials": [
+                    "Viral Infection",
+                    "Bacterial Infection",
+                    "Sepsis",
+                    "Influenza",
+                    "COVID-19",
+                    "Meningitis",
+                    "Gastroenteritis"
+                ],
+                "steps": [
+                    "Check vitals including temperature",
+                    "Give antipyretics like paracetamol",
+                    "Start IV fluids if needed",
+                    "Order CBC and blood cultures",
+                    "Isolate patient if infectious",
+                    "Consider lumbar puncture if meningitis suspected"
+                ]
+            },
+            "timestamp": "2025-11-20 21:59:43.340556"
+        },
+        {
+            "name": "insha",
+            "age": "24",
+            "gender": "Female",
+            "symptoms": "chest pain since morning and continuous coughing since 2 weeks",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-20 22:09:53.399553"
+        },
+        {
+            "name": "insha",
+            "age": "35",
+            "gender": "Female",
+            "symptoms": "chest pain, blood vomiting ,loose motion ,nose bleeding since 2 weeks",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-20 22:13:10.447714"
+        },
+        {
+            "name": "insha",
+            "age": "35",
+            "gender": "Female",
+            "symptoms": "loose motion since 2 days",
+            "analysis": {
+                "differentials": [
+                    "Not enough information"
+                ],
+                "steps": [
+                    "Take detailed medical history",
+                    "Perform complete physical examination",
+                    "Check full set of vitals",
+                    "Order basic lab tests",
+                    "Monitor patient closely"
+                ]
+            },
+            "timestamp": "2025-11-20 22:13:43.494405"
+        },
+        {
+            "name": "insha",
+            "age": "35",
+            "gender": "Female",
+            "symptoms": "loose motion vomiting  since 2 days",
+            "analysis": {
+                "differentials": [
+                    "Viral Infection",
+                    "Bacterial Infection",
+                    "Sepsis",
+                    "Influenza",
+                    "COVID-19",
+                    "Meningitis",
+                    "Gastroenteritis"
+                ],
+                "steps": [
+                    "Check vitals including temperature",
+                    "Give antipyretics like paracetamol",
+                    "Start IV fluids if needed",
+                    "Order CBC and blood cultures",
+                    "Isolate patient if infectious",
+                    "Consider lumbar puncture if meningitis suspected"
+                ]
+            },
+            "timestamp": "2025-11-20 22:13:56.468422"
+        },
+        {
+            "name": "shalom",
+            "age": "88",
+            "gender": "Female",
+            "symptoms": "head pain, stomach pain, back pain ,knee pain since 2 years",
+            "analysis": {
+                "differentials": [
+                    "Osteoarthritis",
+                    "Rheumatoid Arthritis",
+                    "Gout",
+                    "Muscle Strain",
+                    "Fracture",
+                    "Sprain",
+                    "Soft tissue injury"
+                ],
+                "steps": [
+                    "Perform musculoskeletal examination",
+                    "Order X-ray if fracture suspected",
+                    "Check inflammatory markers",
+                    "Give analgesics or NSAIDs",
+                    "Provide rest and supportive care",
+                    "Immobilize if fracture suspected"
+                ]
+            },
+            "timestamp": "2025-11-20 22:15:25.490718"
+        },
+        {
+            "name": "samyuktha",
+            "age": "24",
+            "gender": "Female",
+            "symptoms": "chest pain, loose motion,fever since morning",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-20 22:37:44.144416"
+        },
+        {
+            "name": "samyuktha",
+            "age": "21",
+            "gender": "Female",
+            "symptoms": "chest pain",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-21 00:05:27.806934"
+        },
+        {
+            "name": "samyuktha",
+            "age": "21",
+            "gender": "Female",
+            "symptoms": "chest pain,vomite feel",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-21 00:08:56.194426"
+        },
+        {
+            "name": "samyuktha",
+            "age": "34",
+            "gender": "Female",
+            "symptoms": "chest pain since 2 weeks",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-21 00:31:07.667764"
+        },
+        {
+            "name": "insha",
+            "age": "23",
+            "gender": "Female",
+            "symptoms": "chest pain and breating problem since morning",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-21 09:15:08.130108"
+        },
+        {
+            "name": "samyuktha K S",
+            "age": "21",
+            "gender": "Female",
+            "symptoms": "chest pain since morning ",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-21 09:22:40.338368"
+        },
+        {
+            "name": "samyuktha K S",
+            "age": "21",
+            "gender": "Female",
+            "symptoms": "chest pain since morning",
+            "analysis": {
+                "differentials": [
+                    "Acute Coronary Syndrome",
+                    "Myocardial Infarction",
+                    "Angina Pectoris",
+                    "Aortic Dissection",
+                    "Heart Failure",
+                    "Arrhythmia"
+                ],
+                "steps": [
+                    "Perform ECG immediately",
+                    "Check BP, HR, RR, SpO\u2082",
+                    "Give Aspirin 325mg if no allergy",
+                    "Start oxygen if SpO\u2082 < 94%",
+                    "Draw cardiac enzyme labs",
+                    "Consider IV access and continuous monitoring"
+                ]
+            },
+            "timestamp": "2025-11-21 10:50:05.312416"
+        }
+    ]
+}
